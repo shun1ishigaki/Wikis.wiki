@@ -12,7 +12,7 @@ AppIDを作成するには、`Apple Develop Center`の**Identifiers**のApp IDs�
 <br>
 次の画面でAppIDの設定を行います。情報量が多いので、分割して説明します。  
 まずはAppIDの名前を決めます。画像の部分のことです。  
-![AppIDNameID](http://drive.google.com/uc?export=view&id=0B1mzDVhT-5rVTFhwb09ENTBWaE0)  
+![AppIDNameID](http://drive.google.com/uc?export=view&id=0B1mzDVhT-5rVU1drMGpwcl9MMms)  
 <br>
 AppIDの名前は`App ID Description`という項目で決めます。名前はいつでも変更できるので、アプリに紐付いた分かりやすい名前をつけましょう。  
 ![AppIDDescription](http://drive.google.com/uc?export=view&id=0B1mzDVhT-5rVVXlnMkhqYkVRMmc)  

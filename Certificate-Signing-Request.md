@@ -15,35 +15,35 @@ CSRはp12ファイルを作成するのに必要になります。
 CSRを作成及びiOSのビルドに必要なファイルを作成するときはMacを使用してください。  
 もしかしたらWindowsでもCSRとか作成できるかもしれませんが、このWikiはMacで作成することを前提としていますので、Macを使用してください。(てゆうかそもそもMacじゃないとiOSアプリ作れないから杞憂かもしれません)  
 CSRはキーチェーンアクセスから作成しますので、まずはキーチェーンアクセスを起動します。  
-
+![aaa](http://drive.google.com/uc?export=view&id=0B1mzDVhT-5rVRmp4Y0hZc3RmS1U)  
 <br>
 キーチェーンアクセスの場所はFinderの、  
 **アプリケーション** -> **ユーティリティ** -> **キーチェーンアクセス**  
 にあります。  
-![キーチェーンFinder](/uploads/7cfb380d0a3776c7e1eb02706ff78aca/キーチェーンFinder.png)  
+![キーチェーンFinder](http://drive.google.com/uc?export=view&id=0B1mzDVhT-5rVV25vU3VEUWw5THM)  
 <br>
 キーチェーンを開いたら、メニューバーから  
 **キーチェーンアクセス** -> **証明書アシスタント** -> **認証局に証明書を要求**  
 を選択。  
-![証明書を要求](/uploads/96d6ce3bb3f5160492097d824c9ef7be/証明書を要求.png)  
+![証明書を要求](http://drive.google.com/uc?export=view&id=0B1mzDVhT-5rVY3lMZGNKeEIwaVU)  
 <br>
 証明書アシスタントが開かれます。  
 証明書に関する必要な情報を入力します。CAのメールアドレスについては空白のままで大丈夫です。  
 要求の処理は`ディスクに保存`で`鍵ペア情報を指定`にチェックを入れましょう。  
-![証明書アシスタント-証明書情報](/uploads/5bf138b03e65e44b686d7f2265a86f15/証明書アシスタント-証明書情報.png)  
+![証明書アシスタント-証明書情報](http://drive.google.com/uc?export=view&id=0B1mzDVhT-5rVNTlJVklrOVZlSUE)  
 <br>
 続けるを押して任意の場所に保存します。CSRファイルは後々使うので。保存場所は分かりやすい場所にしましょう。  
-とりあえずデスクトップに保存します。
-![証明書アシスタント-保存場所](/uploads/1aba1ee4197b4032314c3d8292733fe1/証明書アシスタント-保存場所.png)  
+とりあえずデスクトップに保存します。  
+![証明書アシスタント-保存場所](http://drive.google.com/uc?export=view&id=0B1mzDVhT-5rVWGFnZEROR3Nmd2s)  
 <br>
 `鍵ペア情報を指定`にチェックを入れている場合、鍵ペア情報を入力する画面が表示されます。  
 基本的には画像の通りで構いません。先方からの指定がある場合は変更しましょう。  
-![証明書アシスタント-鍵ペア](/uploads/8b367979c922121d632793c21535a8a8/証明書アシスタント-鍵ペア.png)  
+![証明書アシスタント-鍵ペア](http://drive.google.com/uc?export=view&id=0B1mzDVhT-5rVemhqXzVBZXczN0U)  
 <br>
 続けるを押してCSRの作成が完了します。  
 デスクトップにCSRファイルが作成されました。  
-![完了](/uploads/f4cb82397e1ac6667c659ecd9e828c4a/完了.png)
-　![デスクトップに作成](/uploads/654543db505bd3c252a3554df7f561a8/デスクトップに作成.png)  
+![完了](http://drive.google.com/uc?export=view&id=0B1mzDVhT-5rVUmk4QXJBRGlUTVU)
+　![デスクトップに作成](http://drive.google.com/uc?export=view&id=0B1mzDVhT-5rVYVNZX2x3OXZWYTQ)  
 <br>
 それでは今回作成したCSRファイルを使って、iOSのビルドに必要なp12ファイルを作成しましょう！  
 [ここにp12のwiki](https://git.platform.pcp.jp/apps/credentials/wikis/create-p12file)  

@@ -1,5 +1,6 @@
 # p12ファイル
 <br>
+
 Certificates Signing Requestについては[こちら](https://github.com/shun1ishigaki/Wikis/wiki/Certificate-Signing-Request)を参考にして下さい。
 
 ## 1. p12ファイルについて
@@ -72,6 +73,6 @@ CSRを選択して、"continue"をクリックすると証明書が作成され�
 ---
 これでiOSアプリのビルドに必要なp12ファイルが作成できました。  
 次にProvisioningProfileを作成します。  
-次のWikiは[こちら](https://git.platform.pcp.jp/apps/credentials/wikis/create-provisioningprofile)からどうぞ。  
+次のWikiは[こちら](https://github.com/shun1ishigaki/Wikis/wiki/Certificate-Signing-Request)からどうぞ。  
 ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑  
 ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑
